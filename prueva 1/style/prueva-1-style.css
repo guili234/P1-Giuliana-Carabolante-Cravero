@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c4ff71;
+    margin: 0;
+    padding: 0;
+}
+  
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.izquierda {
+    background-color: white;
+    padding: 40px;
+    width: 15%;
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 10px;
+  }
+
+.centro {
+    background-color: white;
+    padding: 40px;
+    width: 15%;
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 10px;
+  }
+
+.derecha {
+    background-color: white;
+    padding: 40px;
+    width: 15%;
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 10px;
+}
+
+.prueba {
+    width: 100px;
+    margin-top: 20px;
+}
+
+.prueba2 {
+    width: 100px;
+    margin-top: 20px;
+}
+
+.prueba3 {
+    width: 100px;
+    margin-top: 20px;
+}
